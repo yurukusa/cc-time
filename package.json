@@ -1,0 +1,27 @@
+{
+  "name": "cc-time",
+  "version": "1.0.0",
+  "description": "When does Claude Code work? Hourly and daily activity heatmap from session transcripts.",
+  "type": "module",
+  "bin": {
+    "cc-time": "./cli.mjs"
+  },
+  "scripts": {
+    "start": "node cli.mjs"
+  },
+  "keywords": [
+    "claude-code",
+    "claude",
+    "ai",
+    "developer-tools",
+    "analytics",
+    "heatmap",
+    "activity",
+    "statistics"
+  ],
+  "author": "yurukusa",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
